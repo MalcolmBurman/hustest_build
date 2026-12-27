@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 480,
+    "left": 0,
+    "width": 2160,
+    "height": 2880,
+    "isRotated": true,
+    "originalWidth": 2160,
+    "originalHeight": 3840
+  },
+  "imagePath": "image-targets/Lagenhet_test_luminance.png",
+  "metadata": null,
+  "name": "Lagenhet_test",
+  "resources": {
+    "originalImage": "Lagenhet_test_original.png",
+    "croppedImage": "Lagenhet_test_cropped.png",
+    "thumbnailImage": "Lagenhet_test_thumbnail.png",
+    "luminanceImage": "Lagenhet_test_luminance.png"
+  },
+  "created": 1798383951898,
+  "updated": 1798383951898
+}
